@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000;
+    margin: 40px;
+}
+
+h1 {
+    text-align: center;
+    color: #000;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #000;
+}
+
+.tabel1 {
+    margin: 20px auto;
+    border: 2px solid black;
+}
+
+.tabel1 td {
+    border: 2px solid black;
+    width: 55px;
+}
+
+.tabel1 td:nth-child(1) {
+    text-align: left;
+}
+
+.tabel1 td:nth-child(2) {
+    text-align: center;
+}
+
+.tabel1 td:nth-child(3) {
+    text-align: right;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #000;
+    margin: 40px;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+table {
+    margin: 20px auto;
+}
+
+td,
+th {
+    border: 2px solid black;
+    width: 55px;
+}
+
+td:nth-child(1) {
+    text-align: left;
+}
+
+td:nth-child(2) {
+    text-align: center;
+}
+
+td:nth-child(3) {
+    text-align: right;
+}
+
+.tabel2 th {
+    text-align: center;
+    font-weight: bold;
+    background-color: #ffffff;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.tabel-container {
+    background-color: #f5f8ff;
+    /* lichte blauwe achtergrond */
+    display: inline-block;
+    padding: 10px;
+}
+
+.tabel-container h3 {
+    margin: 0 0 8px 0;
+    font-weight: bold;
+}
+
+.tabel-drie {
+    border-collapse: collapse;
+}
+
+.tabel-drie td {
+    border: 10px solid black;
+    padding: 8px 16px;
+    text-align: center;
+}
+
+.subtabel {
+    vertical-align: middle;
+    text-align: center;
+    font-weight: normal;
+    width: 55px;
+}
+
+
+
+.tabel4 {
+    margin: 20px auto;
+}
+
+.tabel4 td {
+    border: 2px solid black;
+    width: 55px;
+    background-color: transparent;
+}
+
+.tabel4 td:nth-child(1) {
+    text-align: left;
+}
+
+.tabel4 td:nth-child(2) {
+    text-align: center;
+}
+
+.tabel4 td:nth-child(3) {
+    text-align: right;
+}
+
+.tabel4 tr:nth-of-type(2) td {
+    background-color: #a8a5a5;
+}
+
+.tabel4 tr:hover td {
+    background-color: #a2a3a2;
+}

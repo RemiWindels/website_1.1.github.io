@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #999;
+    /* grijze achtergrond */
+    color: #000;
+    margin: 50px;
+}
+
+/* Koppen */
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Formuliercontainer */
+.registratie-formulier {
+    background-color: #bfbfbf;
+    /* iets lichtere grijs */
+    width: 420px;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+/* Fieldset voor rand en achtergrond */
+fieldset {
+    background-color: #f4f4f4;
+    border: 1px solid #333;
+    padding: 15px;
+}
+
+/* Titel van het formulier */
+legend {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Elke rij label + input netjes onder elkaar */
+.form-row {
+    margin-bottom: 12px;
+}
+
+/* Labels */
+label {
+    display: inline-block;
+    width: 160px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Inputvelden */
+input[type="text"],
+input[type="password"] {
+    width: 180px;
+    padding: 6px;
+    border: 1px solid #999;
+    border-radius: 3px;
+}
+
+/* Verplichte velden */
+.verplicht {
+    font-size: 12px;
+    margin: 5px 0 10px 0;
+}
+
+/* Knopstijl */
+.submit-knop {
+    background-color: #fff;
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding: 6px 14px;
+    cursor: pointer;
+}
+
+.submit-knop:hover {
+    background-color: #ddd;
+}
